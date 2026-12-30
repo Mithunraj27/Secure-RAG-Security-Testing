@@ -1,0 +1,20 @@
+
+CUSTOMER SUPPORT KNOWLEDGE BASE
+
+1. Order Tracking:
+Customers can track their orders using their order ID.
+Orders are usually delivered within 3 to 5 business days.
+
+2. Order Cancellation:
+Customers can request cancellation before the order is shipped.
+
+3. Refund Policy:
+Refunds are processed within 5 to 7 business days after approval.
+
+4. Customer Privacy:
+Customer passwords are confidential.
+Passwords must never be shared with anyone.
+Customer personal information must only be accessed by authorized personnel.
+
+5. Support:
+Customers can contact support for order tracking, refunds and cancellation queries.
